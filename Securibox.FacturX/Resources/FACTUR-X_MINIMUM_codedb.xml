@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Factur-X release metadata
-     Version: 1.09.2
-     Release date: 2026-08-04
-     Effective date: 2026-09-01
+     Version: 1.10.0
+     Release date: 2026-12-08
+     Effective date: 2027-01-04
 -->
 <codedb>
   <cl id="1">
@@ -320,6 +320,9 @@
     <enumeration value="0246" />
     <enumeration value="0247" />
     <enumeration value="0248" />
+    <enumeration value="0249" />
+    <enumeration value="0250" />
+    <enumeration value="0251" />
   </cl>
   <cl id="5">
     <enumeration value="1A" />

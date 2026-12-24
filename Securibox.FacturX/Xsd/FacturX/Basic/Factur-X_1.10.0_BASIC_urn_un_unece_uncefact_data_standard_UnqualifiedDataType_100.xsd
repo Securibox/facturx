@@ -6,21 +6,27 @@
   <xs:complexType name="AmountType">
     <xs:simpleContent>
       <xs:extension base="xs:decimal">
-        <xs:attribute name="currencyID" type="xs:token"/>
+        <xs:attribute name="currencyID" type="udt:AmountTypeCurrencyIDContentType"/>
       </xs:extension>
     </xs:simpleContent>
   </xs:complexType>
+  <xs:simpleType name="AmountTypeCurrencyIDContentType">
+    <xs:restriction base="xs:token"/>
+  </xs:simpleType>
   <xs:complexType name="CodeType">
     <xs:simpleContent>
       <xs:extension base="xs:token"/>
     </xs:simpleContent>
   </xs:complexType>
+  <xs:simpleType name="DateTimeDateTimeStringContentType">
+    <xs:restriction base="xs:string"/>
+  </xs:simpleType>
   <xs:complexType name="DateTimeType">
     <xs:choice>
       <xs:element name="DateTimeString">
         <xs:complexType>
           <xs:simpleContent>
-            <xs:extension base="xs:string">
+            <xs:extension base="udt:DateTimeDateTimeStringContentType">
               <xs:attribute name="format" type="xs:string" use="required"/>
             </xs:extension>
           </xs:simpleContent>
@@ -45,6 +51,19 @@
       <xs:extension base="xs:decimal"/>
     </xs:simpleContent>
   </xs:complexType>
+  <xs:complexType name="QuantityType">
+    <xs:simpleContent>
+      <xs:extension base="xs:decimal">
+        <xs:attribute name="unitCode" type="udt:QuantityTypeUnitCodeContentType"/>
+      </xs:extension>
+    </xs:simpleContent>
+  </xs:complexType>
+  <xs:simpleType name="QuantityTypeUnitCodeContentType">
+    <xs:restriction base="xs:token">
+      <xs:minLength value="1"/>
+      <xs:maxLength value="3"/>
+    </xs:restriction>
+  </xs:simpleType>
   <xs:complexType name="TextType">
     <xs:simpleContent>
       <xs:extension base="xs:string"/>

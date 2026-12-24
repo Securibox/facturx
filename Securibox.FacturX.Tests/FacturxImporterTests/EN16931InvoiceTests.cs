@@ -3439,7 +3439,7 @@ namespace Securibox.FacturX.Tests.FacturxImporterTests
 
             Assert.That(line1!.AssociatedDocumentLineDocument.LineID.Value, Is.EqualTo("1"));
 
-            Assert.That(line1!.SpecifiedTradeProduct.GlobalID.Value, Is.EqualTo("598785412598745"));
+            Assert.That(line1!.SpecifiedTradeProduct.GlobalID.Value, Is.EqualTo("3012345678902"));
             Assert.That(line1!.SpecifiedTradeProduct.GlobalID.SchemeID, Is.EqualTo("0160"));
             Assert.That(line1!.SpecifiedTradeProduct.Name, Is.EqualTo("PRESTATION SUPPORT"));
             Assert.That(line1!.SpecifiedTradeProduct.Description, Is.EqualTo("Description"));
@@ -4021,7 +4021,7 @@ namespace Securibox.FacturX.Tests.FacturxImporterTests
                         0
                     )
                     .Value,
-                Is.EqualTo("587451236587")
+                Is.EqualTo("3024680135798")
             );
             Assert.That(
                 invoice
@@ -4038,7 +4038,7 @@ namespace Securibox.FacturX.Tests.FacturxImporterTests
                         1
                     )
                     .Value,
-                Is.EqualTo("12345678200077")
+                Is.EqualTo("10000000900017")
             );
             Assert.That(
                 invoice
@@ -4055,7 +4055,7 @@ namespace Securibox.FacturX.Tests.FacturxImporterTests
                         2
                     )
                     .Value,
-                Is.EqualTo("DUNS1235487")
+                Is.EqualTo("123456789")
             );
             Assert.That(
                 invoice
@@ -4091,7 +4091,7 @@ namespace Securibox.FacturX.Tests.FacturxImporterTests
                     ?.SpecifiedLegalOrganization
                     .ID
                     .Value,
-                Is.EqualTo("123456782")
+                Is.EqualTo("100000009")
             );
             Assert.That(
                 invoice
@@ -4176,7 +4176,7 @@ namespace Securibox.FacturX.Tests.FacturxImporterTests
                     ?.URIUniversalCommunication
                     .URIID
                     .Value,
-                Is.EqualTo("moi@seller.com")
+                Is.EqualTo("100000009_cdvstatuts")
             );
             Assert.That(
                 invoice
@@ -4186,7 +4186,7 @@ namespace Securibox.FacturX.Tests.FacturxImporterTests
                     ?.URIUniversalCommunication
                     .URIID
                     .SchemeID,
-                Is.EqualTo("EM")
+                Is.EqualTo("0225")
             );
 
             Assert.That(
@@ -4199,7 +4199,7 @@ namespace Securibox.FacturX.Tests.FacturxImporterTests
                 invoice
                     ?.SupplyChainTradeTransaction?.ApplicableHeaderTradeAgreement?.SellerTradeParty?.SpecifiedTaxRegistration?.FirstOrDefault()
                     ?.ID.Value,
-                Is.EqualTo("FR11123456782")
+                Is.EqualTo("FR88100000009")
             );
 
             Assert.That(
@@ -4237,7 +4237,7 @@ namespace Securibox.FacturX.Tests.FacturxImporterTests
                 invoice
                     ?.SupplyChainTradeTransaction?.ApplicableHeaderTradeAgreement?.BuyerTradeParty.GlobalID.FirstOrDefault()
                     ?.Value,
-                Is.EqualTo("3654789851")
+                Is.EqualTo("3012345000017")
             );
             Assert.That(
                 invoice
@@ -4263,7 +4263,7 @@ namespace Securibox.FacturX.Tests.FacturxImporterTests
                     .SpecifiedLegalOrganization
                     .ID
                     .Value,
-                Is.EqualTo("987654321")
+                Is.EqualTo("200000008")
             );
             Assert.That(
                 invoice
@@ -4339,7 +4339,7 @@ namespace Securibox.FacturX.Tests.FacturxImporterTests
                     .URIUniversalCommunication
                     .URIID
                     .Value,
-                Is.EqualTo("me@buyer.com")
+                Is.EqualTo("200000008")
             );
             Assert.That(
                 invoice
@@ -4349,7 +4349,7 @@ namespace Securibox.FacturX.Tests.FacturxImporterTests
                     .URIUniversalCommunication
                     .URIID
                     .SchemeID,
-                Is.EqualTo("EM")
+                Is.EqualTo("0225")
             );
 
             Assert.That(
@@ -4362,7 +4362,7 @@ namespace Securibox.FacturX.Tests.FacturxImporterTests
                 invoice
                     ?.SupplyChainTradeTransaction?.ApplicableHeaderTradeAgreement?.BuyerTradeParty.SpecifiedTaxRegistration?.FirstOrDefault()
                     ?.ID.Value,
-                Is.EqualTo("FR 05 987 654 321")
+                Is.EqualTo("FR37200000008")
             );
 
             Assert.That(
@@ -4471,7 +4471,7 @@ namespace Securibox.FacturX.Tests.FacturxImporterTests
                 invoice
                     ?.SupplyChainTradeTransaction?.ApplicableHeaderTradeAgreement?.SellerTaxRepresentativeTradeParty.SpecifiedTaxRegistration?.FirstOrDefault()
                     ?.ID.Value,
-                Is.EqualTo("FR 05 987 654 321")
+                Is.EqualTo("FR78500000005")
             );
 
             Assert.That(
@@ -4749,7 +4749,7 @@ namespace Securibox.FacturX.Tests.FacturxImporterTests
                     ?.SupplyChainTradeTransaction
                     ?.ApplicableHeaderTradeSettlement
                     ?.CreditorReferenceID,
-                Is.EqualTo("CREDID")
+                Is.EqualTo("FR72ZZZ123456")
             );
             Assert.That(
                 invoice
@@ -4779,7 +4779,7 @@ namespace Securibox.FacturX.Tests.FacturxImporterTests
                 invoice
                     ?.SupplyChainTradeTransaction?.ApplicableHeaderTradeSettlement?.PayeeTradeParty.GlobalID.FirstOrDefault()
                     ?.Value,
-                Is.EqualTo("587451236586")
+                Is.EqualTo("9520000000035")
             );
             Assert.That(
                 invoice
@@ -4815,7 +4815,7 @@ namespace Securibox.FacturX.Tests.FacturxImporterTests
                         0
                     )
                     .TypeCode,
-                Is.EqualTo("30")
+                Is.EqualTo("59")
             );
             Assert.That(
                 invoice
@@ -4823,7 +4823,7 @@ namespace Securibox.FacturX.Tests.FacturxImporterTests
                         0
                     )
                     .PayeePartyCreditorFinancialAccount?.IBANID.Value,
-                Is.EqualTo("FR20 1254 2547 2569 8542 5874 698")
+                Is.EqualTo("FR2012542547256985425874698")
             );
             Assert.That(
                 invoice
@@ -4831,7 +4831,7 @@ namespace Securibox.FacturX.Tests.FacturxImporterTests
                         0
                     )
                     .PayerPartyDebtorFinancialAccount.IBANID.Value,
-                Is.EqualTo("FRDEBIT")
+                Is.EqualTo("FR1530003000708576962828E60")
             );
 
             var taxDistributionList = invoice
@@ -5686,7 +5686,7 @@ namespace Securibox.FacturX.Tests.FacturxImporterTests
 
             Assert.That(line1!.AssociatedDocumentLineDocument.LineID.Value, Is.EqualTo("1"));
 
-            Assert.That(line1!.SpecifiedTradeProduct.GlobalID.Value, Is.EqualTo("598785412598745"));
+            Assert.That(line1!.SpecifiedTradeProduct.GlobalID.Value, Is.EqualTo("3012345678902"));
             Assert.That(line1!.SpecifiedTradeProduct.GlobalID.SchemeID, Is.EqualTo("0160"));
             Assert.That(line1!.SpecifiedTradeProduct.Name, Is.EqualTo("PRESTATION SUPPORT"));
             Assert.That(line1!.SpecifiedTradeProduct.Description, Is.EqualTo("Description"));
@@ -6195,7 +6195,7 @@ namespace Securibox.FacturX.Tests.FacturxImporterTests
                         0
                     )
                     .Value,
-                Is.EqualTo("587451236587")
+                Is.EqualTo("3024680135798")
             );
             Assert.That(
                 invoice
@@ -6214,7 +6214,7 @@ namespace Securibox.FacturX.Tests.FacturxImporterTests
                     ?.SpecifiedLegalOrganization
                     .ID
                     .Value,
-                Is.EqualTo("123456782")
+                Is.EqualTo("100000009")
             );
             Assert.That(
                 invoice
@@ -6299,7 +6299,7 @@ namespace Securibox.FacturX.Tests.FacturxImporterTests
                     ?.URIUniversalCommunication
                     .URIID
                     .Value,
-                Is.EqualTo("moi@seller.com")
+                Is.EqualTo("100000009_cdvstatuts")
             );
             Assert.That(
                 invoice
@@ -6309,7 +6309,7 @@ namespace Securibox.FacturX.Tests.FacturxImporterTests
                     ?.URIUniversalCommunication
                     .URIID
                     .SchemeID,
-                Is.EqualTo("EM")
+                Is.EqualTo("0225")
             );
 
             Assert.That(
@@ -6322,7 +6322,7 @@ namespace Securibox.FacturX.Tests.FacturxImporterTests
                 invoice
                     ?.SupplyChainTradeTransaction?.ApplicableHeaderTradeAgreement?.SellerTradeParty?.SpecifiedTaxRegistration?.FirstOrDefault()
                     ?.ID.Value,
-                Is.EqualTo("FR11123456782")
+                Is.EqualTo("FR88100000009")
             );
 
             Assert.That(
@@ -6360,7 +6360,7 @@ namespace Securibox.FacturX.Tests.FacturxImporterTests
                 invoice
                     ?.SupplyChainTradeTransaction?.ApplicableHeaderTradeAgreement?.BuyerTradeParty.GlobalID.FirstOrDefault()
                     ?.Value,
-                Is.EqualTo("3654789851")
+                Is.EqualTo("3012345000017")
             );
             Assert.That(
                 invoice
@@ -6382,7 +6382,7 @@ namespace Securibox.FacturX.Tests.FacturxImporterTests
                 invoice
                     ?.SupplyChainTradeTransaction?.ApplicableHeaderTradeAgreement?.BuyerTradeParty.GlobalID.FirstOrDefault()
                     ?.Value,
-                Is.EqualTo("3654789851")
+                Is.EqualTo("3012345000017")
             );
             Assert.That(
                 invoice
@@ -6399,7 +6399,7 @@ namespace Securibox.FacturX.Tests.FacturxImporterTests
                     .SpecifiedLegalOrganization
                     .ID
                     .Value,
-                Is.EqualTo("987654321")
+                Is.EqualTo("200000008")
             );
             Assert.That(
                 invoice
@@ -6506,7 +6506,7 @@ namespace Securibox.FacturX.Tests.FacturxImporterTests
                     .URIUniversalCommunication
                     .URIID
                     .Value,
-                Is.EqualTo("me@buyer.com")
+                Is.EqualTo("200000008")
             );
             Assert.That(
                 invoice
@@ -6516,7 +6516,7 @@ namespace Securibox.FacturX.Tests.FacturxImporterTests
                     .URIUniversalCommunication
                     .URIID
                     .SchemeID,
-                Is.EqualTo("EM")
+                Is.EqualTo("0225")
             );
 
             Assert.That(
@@ -6529,7 +6529,7 @@ namespace Securibox.FacturX.Tests.FacturxImporterTests
                 invoice
                     ?.SupplyChainTradeTransaction?.ApplicableHeaderTradeAgreement?.BuyerTradeParty.SpecifiedTaxRegistration?.FirstOrDefault()
                     ?.ID.Value,
-                Is.EqualTo("FR 05 987 654 321")
+                Is.EqualTo("FR37200000008")
             );
 
             Assert.That(
@@ -6637,7 +6637,7 @@ namespace Securibox.FacturX.Tests.FacturxImporterTests
                 invoice
                     ?.SupplyChainTradeTransaction?.ApplicableHeaderTradeAgreement?.SellerTaxRepresentativeTradeParty.SpecifiedTaxRegistration?.FirstOrDefault()
                     ?.ID.Value,
-                Is.EqualTo("FR 05 987 654 321")
+                Is.EqualTo("FR78500000005")
             );
 
             Assert.That(
@@ -6749,7 +6749,7 @@ namespace Securibox.FacturX.Tests.FacturxImporterTests
                     ?.SupplyChainTradeTransaction
                     ?.ApplicableHeaderTradeSettlement
                     ?.CreditorReferenceID,
-                Is.EqualTo("CREDID")
+                Is.EqualTo("FR72ZZZ123456")
             );
             Assert.That(
                 invoice
@@ -6815,7 +6815,7 @@ namespace Securibox.FacturX.Tests.FacturxImporterTests
                         0
                     )
                     .TypeCode,
-                Is.EqualTo("30")
+                Is.EqualTo("59")
             );
             Assert.That(
                 invoice
@@ -6823,7 +6823,7 @@ namespace Securibox.FacturX.Tests.FacturxImporterTests
                         0
                     )
                     .PayerPartyDebtorFinancialAccount.IBANID.Value,
-                Is.EqualTo("FRDEBIT")
+                Is.EqualTo("FR1530003000708576962828E60")
             );
 
             var taxDistributionList = invoice
@@ -6844,7 +6844,7 @@ namespace Securibox.FacturX.Tests.FacturxImporterTests
             Assert.That(taxDistributionList?.ElementAt(1).BasisAmount.Value, Is.EqualTo(60.00));
             Assert.That(taxDistributionList?.ElementAt(1).CategoryCode, Is.EqualTo("E"));
             Assert.That(taxDistributionList?.ElementAt(1).RateApplicablePercent, Is.EqualTo(0.00));
-            Assert.That(taxDistributionList?.ElementAt(1).ExemptionReason, Is.EqualTo("VAT EXEMP"));
+            Assert.That(taxDistributionList?.ElementAt(1).ExemptionReason, Is.EqualTo("TRAVEL"));
             Assert.That(
                 taxDistributionList?.ElementAt(1).ExemptionReasonCode,
                 Is.EqualTo("VATEX-EU-D")
@@ -7213,7 +7213,7 @@ namespace Securibox.FacturX.Tests.FacturxImporterTests
 
             Assert.That(line1!.AssociatedDocumentLineDocument.LineID.Value, Is.EqualTo("1"));
 
-            Assert.That(line1!.SpecifiedTradeProduct.GlobalID.Value, Is.EqualTo("598785412598745"));
+            Assert.That(line1!.SpecifiedTradeProduct.GlobalID.Value, Is.EqualTo("3012345678902"));
             Assert.That(line1!.SpecifiedTradeProduct.GlobalID.SchemeID, Is.EqualTo("0160"));
             Assert.That(line1!.SpecifiedTradeProduct.Name, Is.EqualTo("PRESTATION SUPPORT"));
             Assert.That(line1!.SpecifiedTradeProduct.Description, Is.EqualTo("Description"));
@@ -7402,7 +7402,7 @@ namespace Securibox.FacturX.Tests.FacturxImporterTests
                         0
                     )
                     .Value,
-                Is.EqualTo("587451236587")
+                Is.EqualTo("3024680135798")
             );
             Assert.That(
                 invoice
@@ -7421,7 +7421,7 @@ namespace Securibox.FacturX.Tests.FacturxImporterTests
                     ?.SpecifiedLegalOrganization
                     .ID
                     .Value,
-                Is.EqualTo("123456782")
+                Is.EqualTo("100000009")
             );
             Assert.That(
                 invoice
@@ -7506,7 +7506,7 @@ namespace Securibox.FacturX.Tests.FacturxImporterTests
                     ?.URIUniversalCommunication
                     .URIID
                     .Value,
-                Is.EqualTo("moi@seller.com")
+                Is.EqualTo("100000009_cdvstatuts")
             );
             Assert.That(
                 invoice
@@ -7516,7 +7516,7 @@ namespace Securibox.FacturX.Tests.FacturxImporterTests
                     ?.URIUniversalCommunication
                     .URIID
                     .SchemeID,
-                Is.EqualTo("EM")
+                Is.EqualTo("0225")
             );
 
             Assert.That(
@@ -7529,7 +7529,7 @@ namespace Securibox.FacturX.Tests.FacturxImporterTests
                 invoice
                     ?.SupplyChainTradeTransaction?.ApplicableHeaderTradeAgreement?.SellerTradeParty?.SpecifiedTaxRegistration?.FirstOrDefault()
                     ?.ID.Value,
-                Is.EqualTo("FR11123456782")
+                Is.EqualTo("FR88100000009")
             );
 
             Assert.That(
@@ -7545,7 +7545,7 @@ namespace Securibox.FacturX.Tests.FacturxImporterTests
                 invoice
                     ?.SupplyChainTradeTransaction?.ApplicableHeaderTradeAgreement?.BuyerTradeParty.GlobalID.FirstOrDefault()
                     ?.Value,
-                Is.EqualTo("3654789851")
+                Is.EqualTo("3012345000017")
             );
             Assert.That(
                 invoice
@@ -7567,7 +7567,7 @@ namespace Securibox.FacturX.Tests.FacturxImporterTests
                 invoice
                     ?.SupplyChainTradeTransaction?.ApplicableHeaderTradeAgreement?.BuyerTradeParty.GlobalID.FirstOrDefault()
                     ?.Value,
-                Is.EqualTo("3654789851")
+                Is.EqualTo("3012345000017")
             );
             Assert.That(
                 invoice
@@ -7584,7 +7584,7 @@ namespace Securibox.FacturX.Tests.FacturxImporterTests
                     .SpecifiedLegalOrganization
                     .ID
                     .Value,
-                Is.EqualTo("987654321")
+                Is.EqualTo("200000008")
             );
             Assert.That(
                 invoice
@@ -7669,7 +7669,7 @@ namespace Securibox.FacturX.Tests.FacturxImporterTests
                     .URIUniversalCommunication
                     .URIID
                     .Value,
-                Is.EqualTo("me@buyer.com")
+                Is.EqualTo("200000008")
             );
             Assert.That(
                 invoice
@@ -7679,7 +7679,7 @@ namespace Securibox.FacturX.Tests.FacturxImporterTests
                     .URIUniversalCommunication
                     .URIID
                     .SchemeID,
-                Is.EqualTo("EM")
+                Is.EqualTo("0225")
             );
 
             Assert.That(
@@ -7692,7 +7692,7 @@ namespace Securibox.FacturX.Tests.FacturxImporterTests
                 invoice
                     ?.SupplyChainTradeTransaction?.ApplicableHeaderTradeAgreement?.BuyerTradeParty.SpecifiedTaxRegistration?.FirstOrDefault()
                     ?.ID.Value,
-                Is.EqualTo("FR 05 987 654 321")
+                Is.EqualTo("FR37200000008")
             );
 
             Assert.That(
@@ -7933,7 +7933,7 @@ namespace Securibox.FacturX.Tests.FacturxImporterTests
                         0
                     )
                     .TypeCode,
-                Is.EqualTo("30")
+                Is.EqualTo("58")
             );
             Assert.That(
                 invoice
@@ -7941,7 +7941,7 @@ namespace Securibox.FacturX.Tests.FacturxImporterTests
                         0
                     )
                     .PayeePartyCreditorFinancialAccount?.IBANID.Value,
-                Is.EqualTo("FR20 1254 2547 2569 8542 5874 698")
+                Is.EqualTo("FR2012542547256985425874698")
             );
             Assert.That(
                 invoice
@@ -8290,7 +8290,7 @@ namespace Securibox.FacturX.Tests.FacturxImporterTests
 
             Assert.That(line1!.AssociatedDocumentLineDocument.LineID.Value, Is.EqualTo("1"));
 
-            Assert.That(line1!.SpecifiedTradeProduct.GlobalID.Value, Is.EqualTo("598785412598745"));
+            Assert.That(line1!.SpecifiedTradeProduct.GlobalID.Value, Is.EqualTo("3012345678902"));
             Assert.That(line1!.SpecifiedTradeProduct.GlobalID.SchemeID, Is.EqualTo("0160"));
             Assert.That(line1!.SpecifiedTradeProduct.Name, Is.EqualTo("PRESTATION SUPPORT"));
             Assert.That(line1!.SpecifiedTradeProduct.Description, Is.EqualTo("Description"));
@@ -8552,7 +8552,7 @@ namespace Securibox.FacturX.Tests.FacturxImporterTests
                         0
                     )
                     .Value,
-                Is.EqualTo("587451236587")
+                Is.EqualTo("3024680135798")
             );
             Assert.That(
                 invoice
@@ -8571,7 +8571,7 @@ namespace Securibox.FacturX.Tests.FacturxImporterTests
                     ?.SpecifiedLegalOrganization
                     .ID
                     .Value,
-                Is.EqualTo("123456782")
+                Is.EqualTo("100000009")
             );
             Assert.That(
                 invoice
@@ -8656,7 +8656,7 @@ namespace Securibox.FacturX.Tests.FacturxImporterTests
                     ?.URIUniversalCommunication
                     .URIID
                     .Value,
-                Is.EqualTo("moi@seller.com")
+                Is.EqualTo("100000009_cdvstatuts")
             );
             Assert.That(
                 invoice
@@ -8666,7 +8666,7 @@ namespace Securibox.FacturX.Tests.FacturxImporterTests
                     ?.URIUniversalCommunication
                     .URIID
                     .SchemeID,
-                Is.EqualTo("EM")
+                Is.EqualTo("0225")
             );
 
             Assert.That(
@@ -8679,7 +8679,7 @@ namespace Securibox.FacturX.Tests.FacturxImporterTests
                 invoice
                     ?.SupplyChainTradeTransaction?.ApplicableHeaderTradeAgreement?.SellerTradeParty?.SpecifiedTaxRegistration?.FirstOrDefault()
                     ?.ID.Value,
-                Is.EqualTo("FR11123456782")
+                Is.EqualTo("FR88100000009")
             );
 
             Assert.That(
@@ -8695,7 +8695,7 @@ namespace Securibox.FacturX.Tests.FacturxImporterTests
                 invoice
                     ?.SupplyChainTradeTransaction?.ApplicableHeaderTradeAgreement?.BuyerTradeParty.GlobalID.FirstOrDefault()
                     ?.Value,
-                Is.EqualTo("3654789851")
+                Is.EqualTo("3012345000017")
             );
             Assert.That(
                 invoice
@@ -8717,7 +8717,7 @@ namespace Securibox.FacturX.Tests.FacturxImporterTests
                 invoice
                     ?.SupplyChainTradeTransaction?.ApplicableHeaderTradeAgreement?.BuyerTradeParty.GlobalID.FirstOrDefault()
                     ?.Value,
-                Is.EqualTo("3654789851")
+                Is.EqualTo("3012345000017")
             );
             Assert.That(
                 invoice
@@ -8731,20 +8731,8 @@ namespace Securibox.FacturX.Tests.FacturxImporterTests
                     ?.SupplyChainTradeTransaction
                     ?.ApplicableHeaderTradeAgreement
                     ?.BuyerTradeParty
-                    .SpecifiedLegalOrganization
-                    .ID
-                    .Value,
-                Is.EqualTo("987654321")
-            );
-            Assert.That(
-                invoice
-                    ?.SupplyChainTradeTransaction
-                    ?.ApplicableHeaderTradeAgreement
-                    ?.BuyerTradeParty
-                    .SpecifiedLegalOrganization
-                    .ID
-                    .SchemeID,
-                Is.EqualTo("0002")
+                    .SpecifiedLegalOrganization,
+                Is.Null
             );
 
             Assert.That(
@@ -8772,7 +8760,7 @@ namespace Securibox.FacturX.Tests.FacturxImporterTests
                     ?.BuyerTradeParty
                     .PostalTradeAddress
                     .PostcodeCode,
-                Is.EqualTo("06000")
+                Is.EqualTo("10117")
             );
             Assert.That(
                 invoice
@@ -8781,7 +8769,7 @@ namespace Securibox.FacturX.Tests.FacturxImporterTests
                     ?.BuyerTradeParty
                     .PostalTradeAddress
                     .LineOne,
-                Is.EqualTo("58 rue de la mer")
+                Is.EqualTo("FRIEDRICHSTRASSE 123")
             );
             Assert.That(
                 invoice
@@ -8808,7 +8796,7 @@ namespace Securibox.FacturX.Tests.FacturxImporterTests
                     ?.BuyerTradeParty
                     .PostalTradeAddress
                     .CityName,
-                Is.EqualTo("NICE")
+                Is.EqualTo("BERLIN")
             );
 
             Assert.That(
@@ -8819,7 +8807,7 @@ namespace Securibox.FacturX.Tests.FacturxImporterTests
                     .URIUniversalCommunication
                     .URIID
                     .Value,
-                Is.EqualTo("me@buyer.com")
+                Is.EqualTo("DE135792460")
             );
             Assert.That(
                 invoice
@@ -8829,7 +8817,7 @@ namespace Securibox.FacturX.Tests.FacturxImporterTests
                     .URIUniversalCommunication
                     .URIID
                     .SchemeID,
-                Is.EqualTo("EM")
+                Is.EqualTo("9930")
             );
 
             Assert.That(
@@ -8842,7 +8830,7 @@ namespace Securibox.FacturX.Tests.FacturxImporterTests
                 invoice
                     ?.SupplyChainTradeTransaction?.ApplicableHeaderTradeAgreement?.BuyerTradeParty.SpecifiedTaxRegistration?.FirstOrDefault()
                     ?.ID.Value,
-                Is.EqualTo("FR 05 987 654 321")
+                Is.EqualTo("DE135792460")
             );
 
             Assert.That(
@@ -8993,7 +8981,7 @@ namespace Securibox.FacturX.Tests.FacturxImporterTests
                 invoice
                     ?.SupplyChainTradeTransaction?.ApplicableHeaderTradeDelivery.ShipToTradeParty.GlobalID.FirstOrDefault()
                     ?.Value,
-                Is.EqualTo("3654789851")
+                Is.EqualTo("3760000000109")
             );
             Assert.That(
                 invoice
@@ -9009,7 +8997,7 @@ namespace Securibox.FacturX.Tests.FacturxImporterTests
                     .ShipToTradeParty
                     .PostalTradeAddress
                     .PostcodeCode,
-                Is.EqualTo("06000")
+                Is.EqualTo("10117")
             );
             Assert.That(
                 invoice
@@ -9018,7 +9006,7 @@ namespace Securibox.FacturX.Tests.FacturxImporterTests
                     .ShipToTradeParty
                     .PostalTradeAddress
                     .LineOne,
-                Is.EqualTo("DEL 58 rue de la mer")
+                Is.EqualTo("FRIEDRICHSTRASSE 123")
             );
             Assert.That(
                 invoice
@@ -9166,7 +9154,7 @@ namespace Securibox.FacturX.Tests.FacturxImporterTests
                         0
                     )
                     .TypeCode,
-                Is.EqualTo("30")
+                Is.EqualTo("58")
             );
             Assert.That(
                 invoice
@@ -9174,7 +9162,7 @@ namespace Securibox.FacturX.Tests.FacturxImporterTests
                         0
                     )
                     .PayeePartyCreditorFinancialAccount?.IBANID.Value,
-                Is.EqualTo("FR20 1254 2547 2569 8542 5874 698")
+                Is.EqualTo("FR2012542547256985425874698")
             );
             Assert.That(
                 invoice
@@ -9543,7 +9531,7 @@ namespace Securibox.FacturX.Tests.FacturxImporterTests
 
             Assert.That(line1!.AssociatedDocumentLineDocument.LineID.Value, Is.EqualTo("1"));
 
-            Assert.That(line1!.SpecifiedTradeProduct.GlobalID.Value, Is.EqualTo("598785412598745"));
+            Assert.That(line1!.SpecifiedTradeProduct.GlobalID.Value, Is.EqualTo("3012345678902"));
             Assert.That(line1!.SpecifiedTradeProduct.GlobalID.SchemeID, Is.EqualTo("0160"));
             Assert.That(line1!.SpecifiedTradeProduct.Name, Is.EqualTo("PRESTATION SUPPORT"));
             Assert.That(line1!.SpecifiedTradeProduct.Description, Is.EqualTo("Description"));
@@ -9805,7 +9793,7 @@ namespace Securibox.FacturX.Tests.FacturxImporterTests
                         0
                     )
                     .Value,
-                Is.EqualTo("587451236587")
+                Is.EqualTo("3024680135798")
             );
             Assert.That(
                 invoice
@@ -9824,7 +9812,7 @@ namespace Securibox.FacturX.Tests.FacturxImporterTests
                     ?.SpecifiedLegalOrganization
                     .ID
                     .Value,
-                Is.EqualTo("123456782")
+                Is.EqualTo("100000009")
             );
             Assert.That(
                 invoice
@@ -9909,7 +9897,7 @@ namespace Securibox.FacturX.Tests.FacturxImporterTests
                     ?.URIUniversalCommunication
                     .URIID
                     .Value,
-                Is.EqualTo("moi@seller.com")
+                Is.EqualTo("100000009_cdvstatuts")
             );
             Assert.That(
                 invoice
@@ -9919,7 +9907,7 @@ namespace Securibox.FacturX.Tests.FacturxImporterTests
                     ?.URIUniversalCommunication
                     .URIID
                     .SchemeID,
-                Is.EqualTo("EM")
+                Is.EqualTo("0225")
             );
 
             Assert.That(
@@ -9932,7 +9920,7 @@ namespace Securibox.FacturX.Tests.FacturxImporterTests
                 invoice
                     ?.SupplyChainTradeTransaction?.ApplicableHeaderTradeAgreement?.SellerTradeParty?.SpecifiedTaxRegistration?.FirstOrDefault()
                     ?.ID.Value,
-                Is.EqualTo("FR11123456782")
+                Is.EqualTo("FR88100000009")
             );
 
             Assert.That(
@@ -9948,7 +9936,7 @@ namespace Securibox.FacturX.Tests.FacturxImporterTests
                 invoice
                     ?.SupplyChainTradeTransaction?.ApplicableHeaderTradeAgreement?.BuyerTradeParty.GlobalID.FirstOrDefault()
                     ?.Value,
-                Is.EqualTo("3654789851")
+                Is.EqualTo("3012345000017")
             );
             Assert.That(
                 invoice
@@ -9970,7 +9958,7 @@ namespace Securibox.FacturX.Tests.FacturxImporterTests
                 invoice
                     ?.SupplyChainTradeTransaction?.ApplicableHeaderTradeAgreement?.BuyerTradeParty.GlobalID.FirstOrDefault()
                     ?.Value,
-                Is.EqualTo("3654789851")
+                Is.EqualTo("3012345000017")
             );
             Assert.That(
                 invoice
@@ -9987,7 +9975,7 @@ namespace Securibox.FacturX.Tests.FacturxImporterTests
                     .SpecifiedLegalOrganization
                     .ID
                     .Value,
-                Is.EqualTo("987654321")
+                Is.EqualTo("200000008")
             );
             Assert.That(
                 invoice
@@ -10072,7 +10060,7 @@ namespace Securibox.FacturX.Tests.FacturxImporterTests
                     .URIUniversalCommunication
                     .URIID
                     .Value,
-                Is.EqualTo("me@buyer.com")
+                Is.EqualTo("200000008")
             );
             Assert.That(
                 invoice
@@ -10082,7 +10070,7 @@ namespace Securibox.FacturX.Tests.FacturxImporterTests
                     .URIUniversalCommunication
                     .URIID
                     .SchemeID,
-                Is.EqualTo("EM")
+                Is.EqualTo("0225")
             );
 
             Assert.That(
@@ -10095,7 +10083,7 @@ namespace Securibox.FacturX.Tests.FacturxImporterTests
                 invoice
                     ?.SupplyChainTradeTransaction?.ApplicableHeaderTradeAgreement?.BuyerTradeParty.SpecifiedTaxRegistration?.FirstOrDefault()
                     ?.ID.Value,
-                Is.EqualTo("FR 05 987 654 321")
+                Is.EqualTo("FR37200000008")
             );
 
             Assert.That(
@@ -10246,7 +10234,7 @@ namespace Securibox.FacturX.Tests.FacturxImporterTests
                 invoice
                     ?.SupplyChainTradeTransaction?.ApplicableHeaderTradeDelivery.ShipToTradeParty.GlobalID.FirstOrDefault()
                     ?.Value,
-                Is.EqualTo("3654789851")
+                Is.EqualTo("3760000000109")
             );
             Assert.That(
                 invoice
@@ -10419,7 +10407,7 @@ namespace Securibox.FacturX.Tests.FacturxImporterTests
                         0
                     )
                     .TypeCode,
-                Is.EqualTo("30")
+                Is.EqualTo("58")
             );
             Assert.That(
                 invoice
@@ -10427,7 +10415,7 @@ namespace Securibox.FacturX.Tests.FacturxImporterTests
                         0
                     )
                     .PayeePartyCreditorFinancialAccount?.IBANID.Value,
-                Is.EqualTo("FR20 1254 2547 2569 8542 5874 698")
+                Is.EqualTo("FR2012542547256985425874698")
             );
             Assert.That(
                 invoice
@@ -10793,7 +10781,7 @@ namespace Securibox.FacturX.Tests.FacturxImporterTests
 
             Assert.That(line1!.AssociatedDocumentLineDocument.LineID.Value, Is.EqualTo("1"));
 
-            Assert.That(line1!.SpecifiedTradeProduct.GlobalID.Value, Is.EqualTo("598785412598745"));
+            Assert.That(line1!.SpecifiedTradeProduct.GlobalID.Value, Is.EqualTo("3012345678902"));
             Assert.That(line1!.SpecifiedTradeProduct.GlobalID.SchemeID, Is.EqualTo("0160"));
             Assert.That(line1!.SpecifiedTradeProduct.Name, Is.EqualTo("PRESTATION SUPPORT"));
             Assert.That(line1!.SpecifiedTradeProduct.Description, Is.EqualTo("Description"));
@@ -11055,7 +11043,7 @@ namespace Securibox.FacturX.Tests.FacturxImporterTests
                         0
                     )
                     .Value,
-                Is.EqualTo("587451236587")
+                Is.EqualTo("3024680135798")
             );
             Assert.That(
                 invoice
@@ -11074,7 +11062,7 @@ namespace Securibox.FacturX.Tests.FacturxImporterTests
                     ?.SpecifiedLegalOrganization
                     .ID
                     .Value,
-                Is.EqualTo("123456782")
+                Is.EqualTo("100000009")
             );
             Assert.That(
                 invoice
@@ -11159,7 +11147,7 @@ namespace Securibox.FacturX.Tests.FacturxImporterTests
                     ?.URIUniversalCommunication
                     .URIID
                     .Value,
-                Is.EqualTo("moi@seller.com")
+                Is.EqualTo("100000009_cdvstatuts")
             );
             Assert.That(
                 invoice
@@ -11169,7 +11157,7 @@ namespace Securibox.FacturX.Tests.FacturxImporterTests
                     ?.URIUniversalCommunication
                     .URIID
                     .SchemeID,
-                Is.EqualTo("EM")
+                Is.EqualTo("0225")
             );
 
             Assert.That(
@@ -11182,7 +11170,7 @@ namespace Securibox.FacturX.Tests.FacturxImporterTests
                 invoice
                     ?.SupplyChainTradeTransaction?.ApplicableHeaderTradeAgreement?.SellerTradeParty?.SpecifiedTaxRegistration?.FirstOrDefault()
                     ?.ID.Value,
-                Is.EqualTo("FR11123456782")
+                Is.EqualTo("FR88100000009")
             );
 
             Assert.That(
@@ -11198,7 +11186,7 @@ namespace Securibox.FacturX.Tests.FacturxImporterTests
                 invoice
                     ?.SupplyChainTradeTransaction?.ApplicableHeaderTradeAgreement?.BuyerTradeParty.GlobalID.FirstOrDefault()
                     ?.Value,
-                Is.EqualTo("3654789851")
+                Is.EqualTo("3012345000017")
             );
             Assert.That(
                 invoice
@@ -11220,7 +11208,7 @@ namespace Securibox.FacturX.Tests.FacturxImporterTests
                 invoice
                     ?.SupplyChainTradeTransaction?.ApplicableHeaderTradeAgreement?.BuyerTradeParty.GlobalID.FirstOrDefault()
                     ?.Value,
-                Is.EqualTo("3654789851")
+                Is.EqualTo("3012345000017")
             );
             Assert.That(
                 invoice
@@ -11237,7 +11225,7 @@ namespace Securibox.FacturX.Tests.FacturxImporterTests
                     .SpecifiedLegalOrganization
                     .ID
                     .Value,
-                Is.EqualTo("987654321")
+                Is.EqualTo("200000008")
             );
             Assert.That(
                 invoice
@@ -11322,7 +11310,7 @@ namespace Securibox.FacturX.Tests.FacturxImporterTests
                     .URIUniversalCommunication
                     .URIID
                     .Value,
-                Is.EqualTo("me@buyer.com")
+                Is.EqualTo("200000008")
             );
             Assert.That(
                 invoice
@@ -11332,7 +11320,7 @@ namespace Securibox.FacturX.Tests.FacturxImporterTests
                     .URIUniversalCommunication
                     .URIID
                     .SchemeID,
-                Is.EqualTo("EM")
+                Is.EqualTo("0225")
             );
 
             Assert.That(
@@ -11345,7 +11333,7 @@ namespace Securibox.FacturX.Tests.FacturxImporterTests
                 invoice
                     ?.SupplyChainTradeTransaction?.ApplicableHeaderTradeAgreement?.BuyerTradeParty.SpecifiedTaxRegistration?.FirstOrDefault()
                     ?.ID.Value,
-                Is.EqualTo("FR 05 987 654 321")
+                Is.EqualTo("FR37200000008")
             );
 
             Assert.That(
@@ -11496,7 +11484,7 @@ namespace Securibox.FacturX.Tests.FacturxImporterTests
                 invoice
                     ?.SupplyChainTradeTransaction?.ApplicableHeaderTradeDelivery.ShipToTradeParty.GlobalID.FirstOrDefault()
                     ?.Value,
-                Is.EqualTo("3654789851")
+                Is.EqualTo("3760000000109")
             );
             Assert.That(
                 invoice
@@ -11669,7 +11657,7 @@ namespace Securibox.FacturX.Tests.FacturxImporterTests
                         0
                     )
                     .TypeCode,
-                Is.EqualTo("30")
+                Is.EqualTo("58")
             );
             Assert.That(
                 invoice
@@ -11677,7 +11665,7 @@ namespace Securibox.FacturX.Tests.FacturxImporterTests
                         0
                     )
                     .PayeePartyCreditorFinancialAccount?.IBANID.Value,
-                Is.EqualTo("FR20 1254 2547 2569 8542 5874 698")
+                Is.EqualTo("FR2012542547256985425874698")
             );
             Assert.That(
                 invoice
@@ -12043,7 +12031,7 @@ namespace Securibox.FacturX.Tests.FacturxImporterTests
 
             Assert.That(line1!.AssociatedDocumentLineDocument.LineID.Value, Is.EqualTo("1"));
 
-            Assert.That(line1!.SpecifiedTradeProduct.GlobalID.Value, Is.EqualTo("598785412598745"));
+            Assert.That(line1!.SpecifiedTradeProduct.GlobalID.Value, Is.EqualTo("3012345678902"));
             Assert.That(line1!.SpecifiedTradeProduct.GlobalID.SchemeID, Is.EqualTo("0160"));
             Assert.That(line1!.SpecifiedTradeProduct.Name, Is.EqualTo("PRESTATION SUPPORT"));
             Assert.That(line1!.SpecifiedTradeProduct.Description, Is.EqualTo("Description"));
@@ -12314,7 +12302,7 @@ namespace Securibox.FacturX.Tests.FacturxImporterTests
                         0
                     )
                     .Value,
-                Is.EqualTo("587451236587")
+                Is.EqualTo("3024680135798")
             );
             Assert.That(
                 invoice
@@ -12333,7 +12321,7 @@ namespace Securibox.FacturX.Tests.FacturxImporterTests
                     ?.SpecifiedLegalOrganization
                     .ID
                     .Value,
-                Is.EqualTo("123456782")
+                Is.EqualTo("100000009")
             );
             Assert.That(
                 invoice
@@ -12418,7 +12406,7 @@ namespace Securibox.FacturX.Tests.FacturxImporterTests
                     ?.URIUniversalCommunication
                     .URIID
                     .Value,
-                Is.EqualTo("moi@seller.com")
+                Is.EqualTo("100000009_cdvstatuts")
             );
             Assert.That(
                 invoice
@@ -12428,7 +12416,7 @@ namespace Securibox.FacturX.Tests.FacturxImporterTests
                     ?.URIUniversalCommunication
                     .URIID
                     .SchemeID,
-                Is.EqualTo("EM")
+                Is.EqualTo("0225")
             );
 
             Assert.That(
@@ -12441,7 +12429,7 @@ namespace Securibox.FacturX.Tests.FacturxImporterTests
                 invoice
                     ?.SupplyChainTradeTransaction?.ApplicableHeaderTradeAgreement?.SellerTradeParty?.SpecifiedTaxRegistration?.FirstOrDefault()
                     ?.ID.Value,
-                Is.EqualTo("FR11123456782")
+                Is.EqualTo("FR88100000009")
             );
 
             Assert.That(
@@ -12457,7 +12445,7 @@ namespace Securibox.FacturX.Tests.FacturxImporterTests
                 invoice
                     ?.SupplyChainTradeTransaction?.ApplicableHeaderTradeAgreement?.BuyerTradeParty.GlobalID.FirstOrDefault()
                     ?.Value,
-                Is.EqualTo("3654789851")
+                Is.EqualTo("3012345000017")
             );
             Assert.That(
                 invoice
@@ -12479,7 +12467,7 @@ namespace Securibox.FacturX.Tests.FacturxImporterTests
                 invoice
                     ?.SupplyChainTradeTransaction?.ApplicableHeaderTradeAgreement?.BuyerTradeParty.GlobalID.FirstOrDefault()
                     ?.Value,
-                Is.EqualTo("3654789851")
+                Is.EqualTo("3012345000017")
             );
             Assert.That(
                 invoice
@@ -12493,20 +12481,8 @@ namespace Securibox.FacturX.Tests.FacturxImporterTests
                     ?.SupplyChainTradeTransaction
                     ?.ApplicableHeaderTradeAgreement
                     ?.BuyerTradeParty
-                    .SpecifiedLegalOrganization
-                    .ID
-                    .Value,
-                Is.EqualTo("987654321")
-            );
-            Assert.That(
-                invoice
-                    ?.SupplyChainTradeTransaction
-                    ?.ApplicableHeaderTradeAgreement
-                    ?.BuyerTradeParty
-                    .SpecifiedLegalOrganization
-                    .ID
-                    .SchemeID,
-                Is.EqualTo("0002")
+                    .SpecifiedLegalOrganization,
+                Is.Null
             );
 
             Assert.That(
@@ -12534,7 +12510,7 @@ namespace Securibox.FacturX.Tests.FacturxImporterTests
                     ?.BuyerTradeParty
                     .PostalTradeAddress
                     .PostcodeCode,
-                Is.EqualTo("06000")
+                Is.EqualTo("10117")
             );
             Assert.That(
                 invoice
@@ -12543,7 +12519,7 @@ namespace Securibox.FacturX.Tests.FacturxImporterTests
                     ?.BuyerTradeParty
                     .PostalTradeAddress
                     .LineOne,
-                Is.EqualTo("58 rue de la mer")
+                Is.EqualTo("FRIEDRICHSTRASSE 123")
             );
             Assert.That(
                 invoice
@@ -12570,7 +12546,7 @@ namespace Securibox.FacturX.Tests.FacturxImporterTests
                     ?.BuyerTradeParty
                     .PostalTradeAddress
                     .CityName,
-                Is.EqualTo("NICE")
+                Is.EqualTo("BERLIN")
             );
 
             Assert.That(
@@ -12581,7 +12557,7 @@ namespace Securibox.FacturX.Tests.FacturxImporterTests
                     .URIUniversalCommunication
                     .URIID
                     .Value,
-                Is.EqualTo("me@buyer.com")
+                Is.EqualTo("DE135792460")
             );
             Assert.That(
                 invoice
@@ -12591,7 +12567,7 @@ namespace Securibox.FacturX.Tests.FacturxImporterTests
                     .URIUniversalCommunication
                     .URIID
                     .SchemeID,
-                Is.EqualTo("EM")
+                Is.EqualTo("9930")
             );
 
             Assert.That(
@@ -12604,7 +12580,7 @@ namespace Securibox.FacturX.Tests.FacturxImporterTests
                 invoice
                     ?.SupplyChainTradeTransaction?.ApplicableHeaderTradeAgreement?.BuyerTradeParty.SpecifiedTaxRegistration?.FirstOrDefault()
                     ?.ID.Value,
-                Is.EqualTo("FR 05 987 654 321")
+                Is.EqualTo("DE135792460")
             );
 
             Assert.That(
@@ -12746,7 +12722,7 @@ namespace Securibox.FacturX.Tests.FacturxImporterTests
                 invoice
                     ?.SupplyChainTradeTransaction?.ApplicableHeaderTradeDelivery.ShipToTradeParty.GlobalID.FirstOrDefault()
                     ?.Value,
-                Is.EqualTo("3654789851")
+                Is.EqualTo("3760000000109")
             );
             Assert.That(
                 invoice
@@ -12762,7 +12738,7 @@ namespace Securibox.FacturX.Tests.FacturxImporterTests
                     .ShipToTradeParty
                     .PostalTradeAddress
                     .PostcodeCode,
-                Is.EqualTo("06000")
+                Is.EqualTo("10117")
             );
             Assert.That(
                 invoice
@@ -12771,7 +12747,7 @@ namespace Securibox.FacturX.Tests.FacturxImporterTests
                     .ShipToTradeParty
                     .PostalTradeAddress
                     .LineOne,
-                Is.EqualTo("DEL 58 rue de la mer")
+                Is.EqualTo("FRIEDRICHSTRASSE 123")
             );
             Assert.That(
                 invoice
@@ -12909,7 +12885,7 @@ namespace Securibox.FacturX.Tests.FacturxImporterTests
                         0
                     )
                     .TypeCode,
-                Is.EqualTo("30")
+                Is.EqualTo("58")
             );
             Assert.That(
                 invoice
@@ -12917,7 +12893,7 @@ namespace Securibox.FacturX.Tests.FacturxImporterTests
                         0
                     )
                     .PayeePartyCreditorFinancialAccount?.IBANID.Value,
-                Is.EqualTo("FR20 1254 2547 2569 8542 5874 698")
+                Is.EqualTo("FR2012542547256985425874698")
             );
             Assert.That(
                 invoice
@@ -13283,7 +13259,7 @@ namespace Securibox.FacturX.Tests.FacturxImporterTests
 
             Assert.That(line1!.AssociatedDocumentLineDocument.LineID.Value, Is.EqualTo("1"));
 
-            Assert.That(line1!.SpecifiedTradeProduct.GlobalID.Value, Is.EqualTo("598785412598745"));
+            Assert.That(line1!.SpecifiedTradeProduct.GlobalID.Value, Is.EqualTo("3012345678902"));
             Assert.That(line1!.SpecifiedTradeProduct.GlobalID.SchemeID, Is.EqualTo("0160"));
             Assert.That(line1!.SpecifiedTradeProduct.Name, Is.EqualTo("PRESTATION SUPPORT"));
             Assert.That(line1!.SpecifiedTradeProduct.Description, Is.EqualTo("Description"));
@@ -13539,7 +13515,7 @@ namespace Securibox.FacturX.Tests.FacturxImporterTests
                         0
                     )
                     .Value,
-                Is.EqualTo("587451236587")
+                Is.EqualTo("3024680135798")
             );
             Assert.That(
                 invoice
@@ -13556,7 +13532,7 @@ namespace Securibox.FacturX.Tests.FacturxImporterTests
                         1
                     )
                     .Value,
-                Is.EqualTo("12345678200077")
+                Is.EqualTo("10000000900017")
             );
             Assert.That(
                 invoice
@@ -13573,7 +13549,7 @@ namespace Securibox.FacturX.Tests.FacturxImporterTests
                         2
                     )
                     .Value,
-                Is.EqualTo("DUNS1235487")
+                Is.EqualTo("123456789")
             );
             Assert.That(
                 invoice
@@ -13590,7 +13566,7 @@ namespace Securibox.FacturX.Tests.FacturxImporterTests
                         3
                     )
                     .Value,
-                Is.EqualTo("587451236587")
+                Is.EqualTo("CODE_ROUTAGE1")
             );
             Assert.That(
                 invoice
@@ -13598,7 +13574,7 @@ namespace Securibox.FacturX.Tests.FacturxImporterTests
                         3
                     )
                     .SchemeID,
-                Is.EqualTo("0088")
+                Is.EqualTo("0224")
             );
 
             Assert.That(
@@ -13609,7 +13585,7 @@ namespace Securibox.FacturX.Tests.FacturxImporterTests
                     ?.SpecifiedLegalOrganization
                     .ID
                     .Value,
-                Is.EqualTo("123456782")
+                Is.EqualTo("100000009")
             );
             Assert.That(
                 invoice
@@ -13694,7 +13670,7 @@ namespace Securibox.FacturX.Tests.FacturxImporterTests
                     ?.URIUniversalCommunication
                     .URIID
                     .Value,
-                Is.EqualTo("moi@seller.com")
+                Is.EqualTo("100000009_cdvstatuts")
             );
             Assert.That(
                 invoice
@@ -13704,7 +13680,7 @@ namespace Securibox.FacturX.Tests.FacturxImporterTests
                     ?.URIUniversalCommunication
                     .URIID
                     .SchemeID,
-                Is.EqualTo("EM")
+                Is.EqualTo("0225")
             );
 
             Assert.That(
@@ -13751,7 +13727,7 @@ namespace Securibox.FacturX.Tests.FacturxImporterTests
                 invoice
                     ?.SupplyChainTradeTransaction?.ApplicableHeaderTradeAgreement?.BuyerTradeParty.GlobalID.FirstOrDefault()
                     ?.Value,
-                Is.EqualTo("3654789851")
+                Is.EqualTo("3012345000017")
             );
             Assert.That(
                 invoice
@@ -13777,7 +13753,7 @@ namespace Securibox.FacturX.Tests.FacturxImporterTests
                     .SpecifiedLegalOrganization
                     .ID
                     .Value,
-                Is.EqualTo("987654321")
+                Is.EqualTo("200000008")
             );
             Assert.That(
                 invoice
@@ -13797,7 +13773,7 @@ namespace Securibox.FacturX.Tests.FacturxImporterTests
                     ?.BuyerTradeParty
                     .PostalTradeAddress
                     .CountryID,
-                Is.EqualTo("DE")
+                Is.EqualTo("FR")
             );
             Assert.That(
                 invoice
@@ -13853,7 +13829,7 @@ namespace Securibox.FacturX.Tests.FacturxImporterTests
                     .URIUniversalCommunication
                     .URIID
                     .Value,
-                Is.EqualTo("me@buyer.com")
+                Is.EqualTo("200000008")
             );
             Assert.That(
                 invoice
@@ -13863,7 +13839,7 @@ namespace Securibox.FacturX.Tests.FacturxImporterTests
                     .URIUniversalCommunication
                     .URIID
                     .SchemeID,
-                Is.EqualTo("EM")
+                Is.EqualTo("0225")
             );
 
             Assert.That(
@@ -14045,7 +14021,7 @@ namespace Securibox.FacturX.Tests.FacturxImporterTests
                     .ShipToTradeParty
                     .PostalTradeAddress
                     .LineOne,
-                Is.EqualTo("DEL 58 rue de la mer")
+                Is.EqualTo("58 rue de la mer")
             );
             Assert.That(
                 invoice
@@ -14054,7 +14030,7 @@ namespace Securibox.FacturX.Tests.FacturxImporterTests
                     .ShipToTradeParty
                     .PostalTradeAddress
                     .LineTwo,
-                Is.EqualTo("DEL line 2")
+                Is.EqualTo("Buyer line 2")
             );
             Assert.That(
                 invoice
@@ -14063,7 +14039,7 @@ namespace Securibox.FacturX.Tests.FacturxImporterTests
                     .ShipToTradeParty
                     .PostalTradeAddress
                     .CityName,
-                Is.EqualTo("BERLIN")
+                Is.EqualTo("NICE")
             );
             Assert.That(
                 invoice
@@ -14072,7 +14048,7 @@ namespace Securibox.FacturX.Tests.FacturxImporterTests
                     .ShipToTradeParty
                     .PostalTradeAddress
                     .CountryID,
-                Is.EqualTo("DE")
+                Is.EqualTo("FR")
             );
 
             Assert.That(
@@ -14192,7 +14168,7 @@ namespace Securibox.FacturX.Tests.FacturxImporterTests
                 invoice
                     ?.SupplyChainTradeTransaction?.ApplicableHeaderTradeSettlement?.PayeeTradeParty.GlobalID.FirstOrDefault()
                     ?.Value,
-                Is.EqualTo("587451236586")
+                Is.EqualTo("9520000000035")
             );
             Assert.That(
                 invoice
@@ -14209,7 +14185,7 @@ namespace Securibox.FacturX.Tests.FacturxImporterTests
                     .SpecifiedLegalOrganization
                     .ID
                     .Value,
-                Is.EqualTo("303 656 847")
+                Is.EqualTo("303656847")
             );
             Assert.That(
                 invoice
@@ -14228,7 +14204,7 @@ namespace Securibox.FacturX.Tests.FacturxImporterTests
                         0
                     )
                     .TypeCode,
-                Is.EqualTo("30")
+                Is.EqualTo("58")
             );
             Assert.That(
                 invoice
@@ -14236,7 +14212,7 @@ namespace Securibox.FacturX.Tests.FacturxImporterTests
                         0
                     )
                     .PayeePartyCreditorFinancialAccount?.IBANID.Value,
-                Is.EqualTo("FR20 1254 2547 2569 8542 5874 698")
+                Is.EqualTo("FR2012542547256985425874698")
             );
             Assert.That(
                 invoice
@@ -14643,7 +14619,7 @@ namespace Securibox.FacturX.Tests.FacturxImporterTests
 
             Assert.That(line1!.AssociatedDocumentLineDocument.LineID.Value, Is.EqualTo("1"));
 
-            Assert.That(line1!.SpecifiedTradeProduct.GlobalID.Value, Is.EqualTo("598785412598745"));
+            Assert.That(line1!.SpecifiedTradeProduct.GlobalID.Value, Is.EqualTo("3012345678902"));
             Assert.That(line1!.SpecifiedTradeProduct.GlobalID.SchemeID, Is.EqualTo("0160"));
             Assert.That(
                 line1!.SpecifiedTradeProduct.Name,
@@ -15244,7 +15220,7 @@ namespace Securibox.FacturX.Tests.FacturxImporterTests
                         0
                     )
                     .Value,
-                Is.EqualTo("587451236587")
+                Is.EqualTo("3024680135798")
             );
             Assert.That(
                 invoice
@@ -15261,7 +15237,7 @@ namespace Securibox.FacturX.Tests.FacturxImporterTests
                         1
                     )
                     .Value,
-                Is.EqualTo("12345678200077")
+                Is.EqualTo("10000000900017")
             );
             Assert.That(
                 invoice
@@ -15278,7 +15254,7 @@ namespace Securibox.FacturX.Tests.FacturxImporterTests
                         2
                     )
                     .Value,
-                Is.EqualTo("DUNS1235487")
+                Is.EqualTo("123456789")
             );
             Assert.That(
                 invoice
@@ -15295,7 +15271,7 @@ namespace Securibox.FacturX.Tests.FacturxImporterTests
                         3
                     )
                     .Value,
-                Is.EqualTo("587451236587")
+                Is.EqualTo("CODE_ROUTAGE1")
             );
             Assert.That(
                 invoice
@@ -15303,7 +15279,7 @@ namespace Securibox.FacturX.Tests.FacturxImporterTests
                         3
                     )
                     .SchemeID,
-                Is.EqualTo("0088")
+                Is.EqualTo("0224")
             );
 
             Assert.That(
@@ -15314,7 +15290,7 @@ namespace Securibox.FacturX.Tests.FacturxImporterTests
                     ?.SpecifiedLegalOrganization
                     .ID
                     .Value,
-                Is.EqualTo("123456782")
+                Is.EqualTo("100000009")
             );
             Assert.That(
                 invoice
@@ -15399,7 +15375,7 @@ namespace Securibox.FacturX.Tests.FacturxImporterTests
                     ?.URIUniversalCommunication
                     .URIID
                     .Value,
-                Is.EqualTo("moi@seller.com")
+                Is.EqualTo("100000009_cdvstatuts")
             );
             Assert.That(
                 invoice
@@ -15409,14 +15385,14 @@ namespace Securibox.FacturX.Tests.FacturxImporterTests
                     ?.URIUniversalCommunication
                     .URIID
                     .SchemeID,
-                Is.EqualTo("EM")
+                Is.EqualTo("0225")
             );
 
             Assert.That(
                 invoice
                     ?.SupplyChainTradeTransaction?.ApplicableHeaderTradeAgreement?.SellerTradeParty?.SpecifiedTaxRegistration?.FirstOrDefault()
                     ?.ID.Value,
-                Is.EqualTo("FR11123456782")
+                Is.EqualTo("FR88100000009")
             );
             Assert.That(
                 invoice
@@ -15460,7 +15436,7 @@ namespace Securibox.FacturX.Tests.FacturxImporterTests
                 invoice
                     ?.SupplyChainTradeTransaction?.ApplicableHeaderTradeAgreement?.BuyerTradeParty.GlobalID.FirstOrDefault()
                     ?.Value,
-                Is.EqualTo("3654789851")
+                Is.EqualTo("3012345000017")
             );
             Assert.That(
                 invoice
@@ -15486,7 +15462,7 @@ namespace Securibox.FacturX.Tests.FacturxImporterTests
                     .SpecifiedLegalOrganization
                     .ID
                     .Value,
-                Is.EqualTo("987654321")
+                Is.EqualTo("200000008")
             );
             Assert.That(
                 invoice
@@ -15593,7 +15569,7 @@ namespace Securibox.FacturX.Tests.FacturxImporterTests
                     .URIUniversalCommunication
                     .URIID
                     .Value,
-                Is.EqualTo("me@buyer.com")
+                Is.EqualTo("200000008")
             );
             Assert.That(
                 invoice
@@ -15603,14 +15579,14 @@ namespace Securibox.FacturX.Tests.FacturxImporterTests
                     .URIUniversalCommunication
                     .URIID
                     .SchemeID,
-                Is.EqualTo("EM")
+                Is.EqualTo("0225")
             );
 
             Assert.That(
                 invoice
                     ?.SupplyChainTradeTransaction?.ApplicableHeaderTradeAgreement?.SellerTradeParty?.SpecifiedTaxRegistration?.FirstOrDefault()
                     ?.ID.Value,
-                Is.EqualTo("FR11123456782")
+                Is.EqualTo("FR88100000009")
             );
             Assert.That(
                 invoice
@@ -15875,7 +15851,7 @@ namespace Securibox.FacturX.Tests.FacturxImporterTests
                     ?.SupplyChainTradeTransaction
                     ?.ApplicableHeaderTradeSettlement
                     ?.CreditorReferenceID,
-                Is.EqualTo("CREDID")
+                Is.EqualTo("FR72ZZZ123456")
             );
             Assert.That(
                 invoice
@@ -15905,7 +15881,7 @@ namespace Securibox.FacturX.Tests.FacturxImporterTests
                 invoice
                     ?.SupplyChainTradeTransaction?.ApplicableHeaderTradeSettlement?.PayeeTradeParty.GlobalID.FirstOrDefault()
                     ?.Value,
-                Is.EqualTo("587451236586")
+                Is.EqualTo("9520000000035")
             );
             Assert.That(
                 invoice
@@ -15922,7 +15898,7 @@ namespace Securibox.FacturX.Tests.FacturxImporterTests
                     .SpecifiedLegalOrganization
                     .ID
                     .Value,
-                Is.EqualTo("303 656 847")
+                Is.EqualTo("303656847")
             );
             Assert.That(
                 invoice
@@ -15941,7 +15917,7 @@ namespace Securibox.FacturX.Tests.FacturxImporterTests
                         0
                     )
                     .TypeCode,
-                Is.EqualTo("30")
+                Is.EqualTo("59")
             );
             Assert.That(
                 invoice
@@ -15949,7 +15925,7 @@ namespace Securibox.FacturX.Tests.FacturxImporterTests
                         0
                     )
                     .PayeePartyCreditorFinancialAccount?.IBANID.Value,
-                Is.EqualTo("FR20 1254 2547 2569 8542 5874 698")
+                Is.EqualTo("FR2012542547256985425874698")
             );
             Assert.That(
                 invoice
@@ -15957,7 +15933,7 @@ namespace Securibox.FacturX.Tests.FacturxImporterTests
                         0
                     )
                     .PayerPartyDebtorFinancialAccount.IBANID.Value,
-                Is.EqualTo("FRDEBIT")
+                Is.EqualTo("FR1530003000708576962828E60")
             );
 
             var taxDistributionList = invoice

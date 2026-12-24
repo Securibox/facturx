@@ -13,5 +13,6 @@
         public Minimum.IssueDate TaxPointDate { get; set; }
         public string DueDateTypeCode { get; set; }
         public decimal RateApplicablePercent { get; set; }
+        public Minimum.Amount GrandTotalAmount { get; set; }
     }
 }
