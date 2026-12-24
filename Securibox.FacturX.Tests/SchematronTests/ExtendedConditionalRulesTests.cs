@@ -16,42 +16,42 @@ namespace Securibox.FacturX.Tests.SchematronTests
     {
         private static string BuildInvoice(
             string currency = "EUR",
-            string netPrices = "<ram:NetPriceProductTradePrice><ram:ChargeAmount>10.00</ram:ChargeAmount></ram:NetPriceProductTradePrice>",
+            string netPrices =
+                "<ram:NetPriceProductTradePrice><ram:ChargeAmount>10.00</ram:ChargeAmount></ram:NetPriceProductTradePrice>",
             string lineTotal = "20.00",
             string vatAmount = "4.00"
-        ) =>
-            $"""
-                <rsm:CrossIndustryInvoice xmlns:rsm="urn:un:unece:uncefact:data:standard:CrossIndustryInvoice:100" xmlns:ram="urn:un:unece:uncefact:data:standard:ReusableAggregateBusinessInformationEntity:100" xmlns:udt="urn:un:unece:uncefact:data:standard:UnqualifiedDataType:100">
-                  <rsm:SupplyChainTradeTransaction>
-                    <ram:IncludedSupplyChainTradeLineItem>
-                      <ram:SpecifiedLineTradeAgreement>{netPrices}</ram:SpecifiedLineTradeAgreement>
-                      <ram:SpecifiedLineTradeDelivery>
-                        <ram:BilledQuantity unitCode="C62">2</ram:BilledQuantity>
-                      </ram:SpecifiedLineTradeDelivery>
-                      <ram:SpecifiedLineTradeSettlement>
-                        <ram:ApplicableTradeTax>
-                          <ram:TypeCode>VAT</ram:TypeCode>
-                          <ram:CategoryCode>S</ram:CategoryCode>
-                          <ram:RateApplicablePercent>20.00</ram:RateApplicablePercent>
-                        </ram:ApplicableTradeTax>
-                        <ram:SpecifiedTradeSettlementLineMonetarySummation>
-                          <ram:LineTotalAmount>{lineTotal}</ram:LineTotalAmount>
-                        </ram:SpecifiedTradeSettlementLineMonetarySummation>
-                      </ram:SpecifiedLineTradeSettlement>
-                    </ram:IncludedSupplyChainTradeLineItem>
-                    <ram:ApplicableHeaderTradeSettlement>
-                      <ram:InvoiceCurrencyCode>{currency}</ram:InvoiceCurrencyCode>
-                      <ram:ApplicableTradeTax>
-                        <ram:CalculatedAmount>{vatAmount}</ram:CalculatedAmount>
-                        <ram:TypeCode>VAT</ram:TypeCode>
-                        <ram:BasisAmount>20.00</ram:BasisAmount>
-                        <ram:CategoryCode>S</ram:CategoryCode>
-                        <ram:RateApplicablePercent>20.00</ram:RateApplicablePercent>
-                      </ram:ApplicableTradeTax>
-                    </ram:ApplicableHeaderTradeSettlement>
-                  </rsm:SupplyChainTradeTransaction>
-                </rsm:CrossIndustryInvoice>
-                """;
+        ) => $"""
+            <rsm:CrossIndustryInvoice xmlns:rsm="urn:un:unece:uncefact:data:standard:CrossIndustryInvoice:100" xmlns:ram="urn:un:unece:uncefact:data:standard:ReusableAggregateBusinessInformationEntity:100" xmlns:udt="urn:un:unece:uncefact:data:standard:UnqualifiedDataType:100">
+              <rsm:SupplyChainTradeTransaction>
+                <ram:IncludedSupplyChainTradeLineItem>
+                  <ram:SpecifiedLineTradeAgreement>{netPrices}</ram:SpecifiedLineTradeAgreement>
+                  <ram:SpecifiedLineTradeDelivery>
+                    <ram:BilledQuantity unitCode="C62">2</ram:BilledQuantity>
+                  </ram:SpecifiedLineTradeDelivery>
+                  <ram:SpecifiedLineTradeSettlement>
+                    <ram:ApplicableTradeTax>
+                      <ram:TypeCode>VAT</ram:TypeCode>
+                      <ram:CategoryCode>S</ram:CategoryCode>
+                      <ram:RateApplicablePercent>20.00</ram:RateApplicablePercent>
+                    </ram:ApplicableTradeTax>
+                    <ram:SpecifiedTradeSettlementLineMonetarySummation>
+                      <ram:LineTotalAmount>{lineTotal}</ram:LineTotalAmount>
+                    </ram:SpecifiedTradeSettlementLineMonetarySummation>
+                  </ram:SpecifiedLineTradeSettlement>
+                </ram:IncludedSupplyChainTradeLineItem>
+                <ram:ApplicableHeaderTradeSettlement>
+                  <ram:InvoiceCurrencyCode>{currency}</ram:InvoiceCurrencyCode>
+                  <ram:ApplicableTradeTax>
+                    <ram:CalculatedAmount>{vatAmount}</ram:CalculatedAmount>
+                    <ram:TypeCode>VAT</ram:TypeCode>
+                    <ram:BasisAmount>20.00</ram:BasisAmount>
+                    <ram:CategoryCode>S</ram:CategoryCode>
+                    <ram:RateApplicablePercent>20.00</ram:RateApplicablePercent>
+                  </ram:ApplicableTradeTax>
+                </ram:ApplicableHeaderTradeSettlement>
+              </rsm:SupplyChainTradeTransaction>
+            </rsm:CrossIndustryInvoice>
+            """;
 
         private static string[] FailedRules(string xml)
         {

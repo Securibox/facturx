@@ -31,16 +31,14 @@ namespace Securibox.FacturX.Schematron.Xslt
 
             var typeKey = GenerateTypeKey(lets);
             var dynamicType = _typeCache.GetOrAdd(typeKey, _ => CreateType(lets));
-            var properties = _propertyCache.GetOrAdd(
-                dynamicType,
-                type =>
-                    lets.Keys.Select(k => new
-                        {
-                            Name = k.ToString(),
-                            Prop = type.GetProperty(k.ToString()),
-                        })
-                        .Where(x => x.Prop is not null)
-                        .ToDictionary(x => x.Name, x => x.Prop!)
+            var properties = _propertyCache.GetOrAdd(dynamicType, type =>
+                lets.Keys.Select(k => new
+                    {
+                        Name = k.ToString(),
+                        Prop = type.GetProperty(k.ToString()),
+                    })
+                    .Where(x => x.Prop is not null)
+                    .ToDictionary(x => x.Name, x => x.Prop!)
             );
 
             var instance = Activator.CreateInstance(dynamicType);
