@@ -5,7 +5,7 @@
     <LangVersion>14.0</LangVersion>
     <GeneratePackageOnBuild>True</GeneratePackageOnBuild>
     <Title>Securibox Factur-X Library</Title>
-    <Version>0.6.0-alpha-2</Version>
+    <Version>0.6.0-alpha-4</Version>
     <Company>Securibox</Company>
     <RepositoryUrl>https://github.com/Securibox/facturx</RepositoryUrl>
     <PackageLicenseFile>LICENSE</PackageLicenseFile>
@@ -53,7 +53,7 @@
       <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
     </PackageReference>
     <PackageReference Include="PdfSharp" Version="7.0.0-preview-1" />
-    <PackageReference Include="System.Security.Cryptography.Pkcs" Version="10.0.13" />
+    <PackageReference Include="System.Security.Cryptography.Pkcs" Version="10.0.16" />
     <PackageReference Include="XmpCore" Version="6.1.10.1" />
     <PackageReference Include="XPath2" Version="1.1.5" />
   </ItemGroup>

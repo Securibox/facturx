@@ -73,9 +73,9 @@ namespace Securibox.FacturX {
         /// <summary>
         ///   Looks up a localized string similar to &lt;?xml version=&quot;1.0&quot; encoding=&quot;UTF-8&quot;?&gt;
         ///&lt;!-- Factur-X release metadata
-        ///     Version: 1.09.2
-        ///     Release date: 2026-08-04
-        ///     Effective date: 2026-09-01
+        ///     Version: 1.10.0
+        ///     Release date: 2026-12-08
+        ///     Effective date: 2027-01-04
         ///--&gt;
         ///&lt;codedb&gt;
         ///  &lt;cl id=&quot;1&quot;&gt;
@@ -108,9 +108,9 @@ namespace Securibox.FacturX {
         /// <summary>
         ///   Looks up a localized string similar to &lt;?xml version=&quot;1.0&quot; encoding=&quot;UTF-8&quot;?&gt;
         ///&lt;!-- Factur-X release metadata
-        ///     Version: 1.09.2
-        ///     Release date: 2026-08-04
-        ///     Effective date: 2026-09-01
+        ///     Version: 1.10.0
+        ///     Release date: 2026-12-08
+        ///     Effective date: 2027-01-04
         ///--&gt;
         ///&lt;codedb&gt;
         ///  &lt;cl id=&quot;1&quot;&gt;
@@ -145,9 +145,9 @@ namespace Securibox.FacturX {
         /// <summary>
         ///   Looks up a localized string similar to &lt;?xml version=&quot;1.0&quot; encoding=&quot;UTF-8&quot;?&gt;
         ///&lt;!-- Factur-X release metadata
-        ///     Version: 1.09.2
-        ///     Release date: 2026-08-04
-        ///     Effective date: 2026-09-01
+        ///     Version: 1.10.0
+        ///     Release date: 2026-12-08
+        ///     Effective date: 2027-01-04
         ///--&gt;
         ///&lt;codedb&gt;
         ///  &lt;cl id=&quot;1&quot;&gt;
@@ -183,9 +183,9 @@ namespace Securibox.FacturX {
         /// <summary>
         ///   Looks up a localized string similar to &lt;?xml version=&quot;1.0&quot; encoding=&quot;UTF-8&quot;?&gt;
         ///&lt;!-- Factur-X release metadata
-        ///     Version: 1.09.2
-        ///     Release date: 2026-08-04
-        ///     Effective date: 2026-09-01
+        ///     Version: 1.10.0
+        ///     Release date: 2026-12-08
+        ///     Effective date: 2027-01-04
         ///--&gt;
         ///&lt;codedb&gt;
         ///  &lt;cl id=&quot;1&quot;&gt;
@@ -218,9 +218,9 @@ namespace Securibox.FacturX {
         /// <summary>
         ///   Looks up a localized string similar to &lt;?xml version=&quot;1.0&quot; encoding=&quot;UTF-8&quot;?&gt;
         ///&lt;!-- Factur-X release metadata
-        ///     Version: 1.09.2
-        ///     Release date: 2026-08-04
-        ///     Effective date: 2026-09-01
+        ///     Version: 1.10.0
+        ///     Release date: 2026-12-08
+        ///     Effective date: 2027-01-04
         ///--&gt;
         ///&lt;codedb&gt;
         ///  &lt;cl id=&quot;1&quot;&gt;

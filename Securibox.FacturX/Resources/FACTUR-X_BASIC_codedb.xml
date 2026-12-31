@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Factur-X release metadata
-     Version: 1.09.2
-     Release date: 2026-08-04
-     Effective date: 2026-09-01
+     Version: 1.10.0
+     Release date: 2026-12-08
+     Effective date: 2027-01-04
 -->
 <codedb>
   <cl id="1">
@@ -723,6 +723,9 @@
     <enumeration value="0246" />
     <enumeration value="0247" />
     <enumeration value="0248" />
+    <enumeration value="0249" />
+    <enumeration value="0250" />
+    <enumeration value="0251" />
   </cl>
   <cl id="6">
     <enumeration value="10" />
@@ -3339,6 +3342,17 @@
     <enumeration value="0238" />
     <enumeration value="0239" />
     <enumeration value="0240" />
+    <enumeration value="0241" />
+    <enumeration value="0242" />
+    <enumeration value="0243" />
+    <enumeration value="0244" />
+    <enumeration value="0245" />
+    <enumeration value="0246" />
+    <enumeration value="0247" />
+    <enumeration value="0248" />
+    <enumeration value="0249" />
+    <enumeration value="0250" />
+    <enumeration value="0251" />
   </cl>
   <cl id="12">
     <enumeration value="0002" />
@@ -3584,6 +3598,9 @@
     <enumeration value="0246" />
     <enumeration value="0247" />
     <enumeration value="0248" />
+    <enumeration value="0249" />
+    <enumeration value="0250" />
+    <enumeration value="0251" />
   </cl>
   <cl id="13">
     <enumeration value="1A" />
@@ -3938,6 +3955,7 @@
     <enumeration value="9953" />
     <enumeration value="9957" />
     <enumeration value="9959" />
+    <enumeration value="9960" />
     <enumeration value="AN" />
     <enumeration value="AQ" />
     <enumeration value="AS" />
@@ -4217,6 +4235,24 @@
     <enumeration value="ZZZ" />
   </cl>
   <cl id="19">
+    <enumeration value="VATEX-ES-IGIC11" />
+    <enumeration value="VATEX-ES-IGIC12" />
+    <enumeration value="VATEX-ES-IGIC13" />
+    <enumeration value="VATEX-ES-IGIC1TR" />
+    <enumeration value="VATEX-ES-IGIC25" />
+    <enumeration value="VATEX-ES-IGIC47" />
+    <enumeration value="VATEX-ES-IGIC90" />
+    <enumeration value="VATEX-ES-IPSI7" />
+    <enumeration value="VATEX-ES-IPSI8" />
+    <enumeration value="VATEX-ES-IVA140BIS" />
+    <enumeration value="VATEX-ES-IVA20" />
+    <enumeration value="VATEX-ES-IVA21" />
+    <enumeration value="VATEX-ES-IVA22" />
+    <enumeration value="VATEX-ES-IVA23/24" />
+    <enumeration value="VATEX-ES-IVA25" />
+    <enumeration value="VATEX-ES-N1" />
+    <enumeration value="VATEX-ES-N2" />
+    <enumeration value="VATEX-ES-OTROS" />
     <enumeration value="VATEX-EU-132" />
     <enumeration value="VATEX-EU-132-1A" />
     <enumeration value="VATEX-EU-132-1B" />

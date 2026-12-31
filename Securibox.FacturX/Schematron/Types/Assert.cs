@@ -136,6 +136,16 @@ namespace Securibox.FacturX.Schematron.Types
         )
         {
             expr = TrimOuterParentheses(expr);
+
+            // The 'else' branch extends to the end of the expression, so a leading 'if' has to be
+            // handled before splitting on 'or' / 'and'
+            if (TrySplitConditional(expr, out var condition, out var thenExpr, out var elseExpr))
+            {
+                return EvaluateLogicalExpression(context, navigator, condition)
+                    ? EvaluateLogicalExpression(context, navigator, thenExpr)
+                    : EvaluateLogicalExpression(context, navigator, elseExpr);
+            }
+
             var orParts = SplitTopLevel(expr, " or ");
             if (orParts.Length > 1)
             {
@@ -373,8 +383,7 @@ namespace Securibox.FacturX.Schematron.Types
             var bindings = forMatch.Groups[1].Value.Trim();
             var returnExpr = forMatch.Groups[2].Value.Trim();
 
-            var bindingParts = bindings
-                .Split(',')
+            var bindingParts = SplitBindings(bindings)
                 .Select(b => b.Trim())
 #if NET462
                 .Where(b => b.StartsWithChar('$'))
@@ -562,6 +571,118 @@ namespace Securibox.FacturX.Schematron.Types
             }
 
             return parts.ToArray();
+        }
+
+        /// <summary>
+        /// Returns the positions that are outside any parentheses, brackets and string literals.
+        /// </summary>
+        private static IEnumerable<int> GetTopLevelPositions(string expr)
+        {
+            int depth = 0;
+            char? quote = null;
+
+            for (int i = 0; i < expr.Length; i++)
+            {
+                var c = expr[i];
+                if (quote != null)
+                {
+                    if (c == quote)
+                    {
+                        quote = null;
+                    }
+                }
+                else if (c is '\'' or '"')
+                {
+                    quote = c;
+                }
+                else if (c is '(' or '[')
+                {
+                    depth++;
+                }
+                else if (c is ')' or ']')
+                {
+                    depth--;
+                }
+                else if (depth == 0)
+                {
+                    yield return i;
+                }
+            }
+        }
+
+        /// <summary>
+        /// Splits 'for' / 'let' bindings on the commas that separate them, ignoring the ones that
+        /// belong to a function call, a sequence, a predicate or a string literal.
+        /// </summary>
+        private static List<string> SplitBindings(string bindings)
+        {
+            var parts = new List<string>();
+            int last = 0;
+
+            foreach (var i in GetTopLevelPositions(bindings))
+            {
+                if (bindings[i] == ',')
+                {
+                    parts.Add(bindings.Substring(last, i - last));
+                    last = i + 1;
+                }
+            }
+
+            parts.Add(bindings.Substring(last));
+            return parts;
+        }
+
+        /// <summary>
+        /// Splits an expression of the form 'if (condition) then a else b'.
+        /// </summary>
+        private static bool TrySplitConditional(
+            string expr,
+            out string condition,
+            out string thenExpr,
+            out string elseExpr
+        )
+        {
+            condition = thenExpr = elseExpr = string.Empty;
+
+            if (!Regex.IsMatch(expr, @"^if\s*\("))
+            {
+                return false;
+            }
+
+            int thenIndex = -1;
+            int nestedConditionals = 0;
+            var keyword = new Regex(@"\G(?<![\w:$.\-/@])(if(?=\s*\()|then|else)(?![\w:.\-])");
+
+            foreach (var i in GetTopLevelPositions(expr).Skip(1))
+            {
+                var match = keyword.Match(expr, i);
+                if (!match.Success)
+                {
+                    continue;
+                }
+
+                if (match.Value == "if")
+                {
+                    nestedConditionals++;
+                }
+                else if (match.Value == "then" && thenIndex < 0)
+                {
+                    thenIndex = i;
+                }
+                else if (match.Value == "else" && nestedConditionals > 0)
+                {
+                    nestedConditionals--;
+                }
+                else if (match.Value == "else" && thenIndex >= 0)
+                {
+                    condition = expr.Substring(2, thenIndex - 2).Trim();
+                    thenExpr = expr.Substring(thenIndex + 4, i - thenIndex - 4).Trim();
+                    elseExpr = expr.Substring(i + 4).Trim();
+                    return true;
+                }
+            }
+
+            return false;
         }
 
         private static string TrimOuterParentheses(string expr)

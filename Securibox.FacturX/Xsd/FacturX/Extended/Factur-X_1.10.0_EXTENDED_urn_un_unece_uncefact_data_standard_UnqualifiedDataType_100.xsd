@@ -6,10 +6,13 @@
   <xs:complexType name="AmountType">
     <xs:simpleContent>
       <xs:extension base="xs:decimal">
-        <xs:attribute name="currencyID" type="xs:token"/>
+        <xs:attribute name="currencyID" type="udt:AmountTypeCurrencyIDContentType"/>
       </xs:extension>
     </xs:simpleContent>
   </xs:complexType>
+  <xs:simpleType name="AmountTypeCurrencyIDContentType">
+    <xs:restriction base="xs:token"/>
+  </xs:simpleType>
   <xs:complexType name="BinaryObjectType">
     <xs:simpleContent>
       <xs:extension base="xs:base64Binary">
@@ -21,17 +24,23 @@
   <xs:complexType name="CodeType">
     <xs:simpleContent>
       <xs:extension base="xs:token">
-        <xs:attribute name="listID" type="xs:token" use="optional"/>
+        <xs:attribute name="listID" type="xs:token"/>
         <xs:attribute name="listVersionID" type="xs:token"/>
       </xs:extension>
     </xs:simpleContent>
   </xs:complexType>
+  <xs:simpleType name="DateDateStringContentType">
+    <xs:restriction base="xs:string"/>
+  </xs:simpleType>
+  <xs:simpleType name="DateTimeDateTimeStringContentType">
+    <xs:restriction base="xs:string"/>
+  </xs:simpleType>
   <xs:complexType name="DateTimeType">
     <xs:choice>
       <xs:element name="DateTimeString">
         <xs:complexType>
           <xs:simpleContent>
-            <xs:extension base="xs:string">
+            <xs:extension base="udt:DateTimeDateTimeStringContentType">
               <xs:attribute name="format" type="xs:string" use="required"/>
             </xs:extension>
           </xs:simpleContent>
@@ -44,7 +53,7 @@
       <xs:element name="DateString">
         <xs:complexType>
           <xs:simpleContent>
-            <xs:extension base="xs:string">
+            <xs:extension base="udt:DateDateStringContentType">
               <xs:attribute name="format" type="xs:string" use="required"/>
             </xs:extension>
           </xs:simpleContent>
@@ -64,6 +73,24 @@
       <xs:element name="Indicator" type="xs:boolean"/>
     </xs:choice>
   </xs:complexType>
+  <xs:complexType name="MeasureType">
+    <xs:simpleContent>
+      <xs:extension base="xs:decimal">
+        <xs:attribute name="unitCode" type="udt:MeasureTypeUnitCodeContentType"/>
+      </xs:extension>
+    </xs:simpleContent>
+  </xs:complexType>
+  <xs:simpleType name="MeasureTypeUnitCodeContentType">
+    <xs:restriction base="xs:token">
+      <xs:minLength value="1"/>
+      <xs:maxLength value="3"/>
+    </xs:restriction>
+  </xs:simpleType>
+  <xs:complexType name="NumericType">
+    <xs:simpleContent>
+      <xs:extension base="xs:decimal"/>
+    </xs:simpleContent>
+  </xs:complexType>
   <xs:complexType name="PercentType">
     <xs:simpleContent>
       <xs:extension base="xs:decimal"/>
@@ -72,8 +99,19 @@
   <xs:complexType name="QuantityType">
     <xs:simpleContent>
       <xs:extension base="xs:decimal">
-        <xs:attribute name="unitCode" type="xs:token"/>
+        <xs:attribute name="unitCode" type="udt:QuantityTypeUnitCodeContentType"/>
       </xs:extension>
+    </xs:simpleContent>
+  </xs:complexType>
+  <xs:simpleType name="QuantityTypeUnitCodeContentType">
+    <xs:restriction base="xs:token">
+      <xs:minLength value="1"/>
+      <xs:maxLength value="3"/>
+    </xs:restriction>
+  </xs:simpleType>
+  <xs:complexType name="RateType">
+    <xs:simpleContent>
+      <xs:extension base="xs:decimal"/>
     </xs:simpleContent>
   </xs:complexType>
   <xs:complexType name="TextType">

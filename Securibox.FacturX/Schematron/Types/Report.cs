@@ -17,7 +17,7 @@ namespace Securibox.FacturX.Schematron.Types
             return new EvaluationResult
             {
                 Assertion = this,
-                IsWarning = !res.IsError,
+                IsWarning = !(res.IsError || res.IsWarning),
                 AssertInnerText = this.EvaluateDescriptionFragment(context),
             };
         }
