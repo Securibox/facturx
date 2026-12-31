@@ -17,7 +17,8 @@ namespace Securibox.FacturX.Tests.SchematronTests
     /// </summary>
     internal class InvalidInvoiceTests
     {
-        private const string DocumentId = "//*[local-name()='ExchangedDocument']/*[local-name()='ID']";
+        private const string DocumentId =
+            "//*[local-name()='ExchangedDocument']/*[local-name()='ID']";
         private const string Currency = "//*[local-name()='InvoiceCurrencyCode']";
         private const string BilledQuantity = "//*[local-name()='BilledQuantity']";
 
