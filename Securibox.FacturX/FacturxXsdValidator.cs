@@ -37,8 +37,7 @@ namespace Securibox.FacturX
             var schemaSet = new XmlSchemaSet();
             foreach (var resourceName in resourceNames)
             {
-                using var stream =
-                    asm.GetManifestResourceStream(resourceName)
+                using var stream = asm.GetManifestResourceStream(resourceName)
                     ?? throw new FileNotFoundException($"Resource not found: {resourceName}");
 
                 var schema = XmlSchema.Read(stream, null);
